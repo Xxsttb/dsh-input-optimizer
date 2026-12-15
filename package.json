@@ -1,6 +1,6 @@
 {
   "name": "dsh-input-optimizer",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "private": true,
   "description": "DeepSeek Harness plugin: a four-pointed-star button left of the composer model selector that rewrites your draft before you send it — fixing grammar, ambiguity and wrong execution order — plus a dedicated settings page.",
   "type": "module",
